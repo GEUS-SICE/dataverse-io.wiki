@@ -1,4 +1,4 @@
-Check out Ken's excellent [download-all.sh](https://raw.githubusercontent.com/GEUS-SICE/dataverse-io/main/download-all.sh) script.
+Check out Ken's excellent [download-all.sh](https://github.com/GEUS-SICE/dataverse-io/blob/main/download-all.sh) script.
 
 ```
 # To download all files in a flat folder, such as the PROMICE IV product
